@@ -7,8 +7,8 @@ description: Creates one DexURL short link per marketing channel for a campaign 
 
 Use the DexURL connector tools to give each channel of a campaign its own short link, so the clicks can be
 told apart later. The tools are `get_account`, `find_links`, `get_link`, `get_stats`, `create_link`,
-`update_link` and `delete_link`. If the DexURL connector is not connected, say so and point the user to
-https://dexurl.com/connect.
+`update_link` and `delete_link`. If the DexURL connector is not connected, say so and ask the user to
+connect DexURL in Claude's connector settings.
 
 ## Before creating anything
 

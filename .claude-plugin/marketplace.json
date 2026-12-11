@@ -9,7 +9,7 @@
       "name": "dexurl",
       "source": "./claude-plugin",
       "description": "Connects Claude to your DexURL account and adds a campaign-links skill that creates one short link per channel.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT",
       "keywords": ["short links", "qr codes", "campaigns"]
     }
